@@ -216,3 +216,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ====================================================================
+# CUSTOM AI/ML & GOOGLE COLAB ADDITIONS
+# ====================================================================
+
+# 1. Block Data Files (Crucial for Pandas/NumPy learning blocks)
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.pkl
+*.pickle
+
+# 2. Block Compressed Datasets
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+
+# 3. Block Folders specifically meant for raw data download/inputs
+data/
+datasets/
+inputs/
+
+# 4. Block Hidden Google Colab / Jupyter Checkpoint files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# 5. Block OS-specific junk files (e.g., if you review notes on a Mac/Windows machine)
+.DS_Store
+Thumbs.db
