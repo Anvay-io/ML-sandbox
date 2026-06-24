@@ -243,6 +243,23 @@ inputs/
 
 # 4. Block Hidden Google Colab / Jupyter Checkpoint files
 .ipynb_checkpoints/
+
+# ====================================================================
+# SECURITY & CONFIGURATION KEYS (For future advanced modules)
+# ====================================================================
+# Hidden environment files that store private API keys
+.env
+.env.local
+.env.*.local
+
+# Kaggle API credential files (if you use the Kaggle CLI in Colab)
+kaggle.json
+
+# Configuration and credential files
+credentials.json
+client_secret.json
+*.pem
+*.key
 .virtual_documents/
 
 # 5. Block OS-specific junk files (e.g., if you review notes on a Mac/Windows machine)
